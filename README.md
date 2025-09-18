@@ -1,1 +1,2 @@
-# EODB
+# eodp
+EODP main repository
